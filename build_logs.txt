@@ -1,0 +1,12 @@
+GEN INST OUT:\n\nERR:\nTraceback (most recent call last):
+  File "/mnt/data/ms_vrp_project/scripts/generate_instances.py", line 2, in <module>
+    from ms_vrp.data.generators import write_instance_triplet
+ModuleNotFoundError: No module named 'ms_vrp'
+\nRUN DEMO OUT:\n\nERR:\nTraceback (most recent call last):
+  File "/mnt/data/ms_vrp_project/scripts/run_experiments.py", line 4, in <module>
+    from ms_vrp.utils.io import load_yaml
+ModuleNotFoundError: No module named 'ms_vrp'
+\nPOST OUT:\n\nERR:\nTraceback (most recent call last):
+  File "/mnt/data/ms_vrp_project/scripts/postprocess_results.py", line 5, in <module>
+    from ms_vrp.evaluation.plots import write_ecdf_csv, scatter_cost_co2
+ModuleNotFoundError: No module named 'ms_vrp'

@@ -1,0 +1,2 @@
+vehicles,capacity,shifts,Ts_min,max_distance_km,rest_min_h,weekly_limit_h,avg_speed_kmh,ev_ratio,ice_ef_g_per_km,ev_kwh_per_km,grid_g_per_kwh
+12,300,2,600,260,11,40,25,0.3,180,0.22,430

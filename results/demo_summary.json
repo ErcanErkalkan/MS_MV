@@ -1,0 +1,62 @@
+[
+  {
+    "instance": "holte_200_demo",
+    "de_obj": 465.39811131711906,
+    "de_cost": 381.35507900581706,
+    "de_co2": 58.87359709691802,
+    "de_energy": 25.169435214383924,
+    "milp_status": "Not Solved",
+    "milp_obj": 105.93086405572316,
+    "compute_wh": 0.05424167290409406
+  },
+  {
+    "instance": "istanbul_l",
+    "de_obj": 2596071.393474893,
+    "de_cost": 2282.441120410867,
+    "de_co2": 352.36326016902956,
+    "de_energy": 150.64111394711725,
+    "milp_status": "Not Solved",
+    "milp_obj": 245.05240542476332,
+    "compute_wh": 1.429659742959772
+  },
+  {
+    "instance": "istanbul_m",
+    "de_obj": 3033725.798351043,
+    "de_cost": 1431.2805844038257,
+    "de_co2": 220.96109662026254,
+    "de_energy": 94.46451857065249,
+    "milp_status": "Infeasible",
+    "milp_obj": 175.33292268159337,
+    "compute_wh": 0.6187961306934885
+  },
+  {
+    "instance": "istanbul_s_demo",
+    "de_obj": 364.6424816794206,
+    "de_cost": 298.7942130151433,
+    "de_co2": 46.127850605277814,
+    "de_energy": 19.720418058999464,
+    "milp_status": "Not Solved",
+    "milp_obj": 81.5924100899688,
+    "compute_wh": 0.017435498927268717
+  },
+  {
+    "instance": "li_lim_150_demo",
+    "de_obj": 404.1139397671541,
+    "de_cost": 331.13779295559914,
+    "de_co2": 51.12105247648539,
+    "de_energy": 21.85509433506954,
+    "milp_status": "Not Solved",
+    "milp_obj": 95.22081793895126,
+    "compute_wh": 0.021811537504129938
+  },
+  {
+    "instance": "solomon_100_demo",
+    "de_obj": 361.03151487774437,
+    "de_cost": 295.835325781924,
+    "de_co2": 45.67105759421341,
+    "de_energy": 19.525131501606985,
+    "milp_status": "Not Solved",
+    "milp_obj": 80.8376611355188,
+    "compute_wh": 0.013319071808755398
+  }
+]

@@ -1,0 +1,29 @@
+seed: 123
+weights:
+  cost: 1.0
+  energy: 1.0
+  co2: 1.0
+penalties:
+  shift_overflow: 1000.0
+tw:
+  service_mean_min: 10
+  service_sd_min: 3
+shifts:
+  per_vehicle: 2
+  Ts_min: 480
+  rest_min_h: 11
+  weekly_limit_h: 40
+vehicles:
+  count: 6
+  capacity: 200
+  max_distance_km: 220
+sustainability:
+  avg_speed_kmh: 25
+  ice_ef_g_per_km: 180
+  ev_kwh_per_km: 0.22
+  grid_g_per_kwh: 430
+  ev_ratio: 0.3
+compute_energy:
+  sample_hz: 1
+  cpu_tdp_w: 65
+  idle_w: 12
